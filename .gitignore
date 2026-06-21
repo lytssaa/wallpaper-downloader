@@ -1,0 +1,12 @@
+# __pycache__/
+*.pyc
+*.pyo
+
+# 壁纸数据
+wallpapers/*.jpg
+wallpapers/*.png
+wallpapers/*.webp
+wallpapers/wallpapers_meta.json
+
+# 调试日志
+tray_debug.log
