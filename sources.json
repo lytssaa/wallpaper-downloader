@@ -1,0 +1,63 @@
+[
+  {
+    "id": "bing",
+    "name": "Bing 每日壁纸",
+    "type": "bing",
+    "description": "微软 Bing 每日精选壁纸，高清无水印",
+    "config": {
+      "mkt": "zh-CN",
+      "days": 3
+    },
+    "builtin": true,
+    "enabled": true
+  },
+  {
+    "id": "loremflickr",
+    "name": "LoremFlickr 随机",
+    "type": "loremflickr",
+    "description": "免费随机高质量图片，支持多种主题",
+    "config": {
+      "category": "nature",
+      "count": 3
+    },
+    "builtin": true,
+    "enabled": true
+  },
+  {
+    "id": "bizhihui",
+    "name": "壁纸汇",
+    "type": "bizhihui",
+    "description": "bizhihui.com 高清壁纸站，4K/8K，无需注册",
+    "config": {
+      "count": 3
+    },
+    "builtin": true,
+    "enabled": true
+  },
+  {
+    "id": "meituji",
+    "name": "美图集",
+    "type": "meituji",
+    "description": "photo.ihansen.org 美图集，免费高清壁纸，每日更新",
+    "config": {
+      "count": 3
+    },
+    "builtin": true,
+    "enabled": true
+  },
+  {
+    "id": "wallhaven",
+    "name": "Wallhaven",
+    "type": "wallhaven",
+    "description": "知名壁纸站，需自行注册获取API Key",
+    "config": {
+      "api_key": "",
+      "categories": "100",
+      "purity": "100",
+      "atleast": "1920x1080",
+      "count": 3
+    },
+    "builtin": true,
+    "enabled": false
+  }
+]

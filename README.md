@@ -10,7 +10,7 @@
 
 ## 它是什么
 
-WallStream 是一个运行在本地的 Windows 壁纸管理工具。它从 **Bing 每日精选** 和 **Unsplash** 自动拉取高质量图片，通过浏览器界面管理你的壁纸库，支持定时自动换壁纸，以系统托盘方式后台静默运行，不占用终端窗口。
+WallStream 是一个运行在本地的 Windows 壁纸管理工具。它从 **Bing 每日精选**、**Unsplash**、**必汇壁纸**、**美图集**、**LoremFlickr** 等多个来源自动拉取高质量图片，通过浏览器界面管理你的壁纸库，支持定时自动换壁纸，以系统托盘方式后台静默运行，不占用终端窗口。
 
 ---
 
@@ -44,7 +44,7 @@ WallStream 是一个运行在本地的 Windows 壁纸管理工具。它从 **Bin
 
 ## 功能
 
-- **壁纸下载** — 一键拉取 Bing 每日壁纸 + Unsplash 随机图片
+- **壁纸下载** — 一键拉取 Bing 每日壁纸 + Unsplash 随机图片 + 必汇壁纸 + 美图集 + LoremFlickr
 - **画廊浏览** — 缩略图网格，懒加载，按全部 / 今日 / 收藏筛选
 - **设为桌面** — 点击图片即可设为 Windows 桌面壁纸
 - **定时换壁纸** — 设置间隔（1 分钟 ~ 2 小时），后台自动轮换
@@ -92,13 +92,24 @@ wallpaper-downloader/
 ├── index.html             # 前端页面
 ├── script.js              # 前端交互
 ├── styles.css             # 界面样式
+├── sources.json           # 壁纸源配置
+├── tray_icon.ico          # 托盘图标
 ├── 启动壁纸服务.bat        # 后台启动脚本
 ├── 停止壁纸服务.bat        # 停止脚本
 ├── downloaders/
+│   ├── __init__.py
 │   ├── bing.py            # Bing 壁纸下载器
-│   └── unsplash.py        # Unsplash 下载器
+│   ├── unsplash.py        # Unsplash 下载器
+│   ├── bizhihui.py        # 必汇壁纸下载器
+│   ├── loremflickr.py      # LoremFlickr 下载器
+│   ├── meituji.py          # 美图集下载器
+│   ├── scraper.py          # 通用爬虫
+│   └── source_manager.py   # 壁纸源管理
 ├── utils/
-│   └── metadata.py        # 元数据管理
+│   ├── __init__.py
+│   ├── metadata.py        # 元数据管理
+│   ├── image_utils.py     # 图片工具
+│   └── site_analyzer.py    # 网站分析工具
 └── wallpapers/            # 下载的壁纸文件
 ```
 
